@@ -1,0 +1,30 @@
+[Version]
+signature="$CHICAGO$"
+
+[DefaultInstall]
+CopyFiles = Scheme.Cur, Scheme.Txt
+AddReg    = Scheme.Reg
+
+[DestinationDirs]
+Scheme.Cur = 10,"%CUR_DIR%"
+Scheme.Txt = 10,"%CUR_DIR%"
+
+[Scheme.Cur]
+star-wand-normal.ani
+star-wand-normal.cur
+star-wand-link.cur
+star-wand-busy.ani
+star-wand-working.ani
+star-wand-text.cur
+star-wand-precision.cur
+star-wand-move.cur
+
+[Scheme.Txt]
+README.txt
+
+[Scheme.Reg]
+HKCU,"Control Panel\Cursors\Schemes","%SCHEME_NAME%",,"%10%\%CUR_DIR%\star-wand-normal.ani,%10%\%CUR_DIR%\star-wand-normal.ani,%10%\%CUR_DIR%\star-wand-working.ani,%10%\%CUR_DIR%\star-wand-busy.ani,%10%\%CUR_DIR%\star-wand-precision.cur,%10%\%CUR_DIR%\star-wand-text.cur,%10%\%CUR_DIR%\star-wand-normal.cur,%10%\%CUR_DIR%\star-wand-normal.cur,%10%\%CUR_DIR%\star-wand-normal.cur,%10%\%CUR_DIR%\star-wand-normal.cur,%10%\%CUR_DIR%\star-wand-normal.cur,%10%\%CUR_DIR%\star-wand-normal.cur,%10%\%CUR_DIR%\star-wand-move.cur,%10%\%CUR_DIR%\star-wand-normal.cur,%10%\%CUR_DIR%\star-wand-link.cur"
+
+[Strings]
+CUR_DIR = "Cursors\Maika Star Wand Pixel"
+SCHEME_NAME = "Maika's Star Wand (Pixel)"
